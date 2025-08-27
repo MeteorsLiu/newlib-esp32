@@ -6,7 +6,7 @@
 
 #define UART0_BAUDRATE		115200
 
-#define UART0_TX_ADDR		0x60000000
+#define UART0_TX_ADDR		0x3ff40000
 #define UART0_BASE	        0x3ff40000
 #define UART0_CLKDIV_REG	(UART0_BASE + 0x14)
 #define UART0_STATUS		(UART0_BASE + 0x1c)
